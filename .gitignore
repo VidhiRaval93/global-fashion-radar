@@ -1,0 +1,55 @@
+# Node / build
+node_modules/
+dist/
+.build/
+.out/
+.next/
+.vite/
+coverage/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Env
+.env
+.env.*
+.supabase/*.env
+
+# Supabase
+supabase/.temp/
+.supabase/
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# Lovable exports (zips)
+*.zip
+
+# Backend specific
+backend/node_modules/
+backend/playwright_sessions/
+backend/*.png
+backend/*.html
+backend/*.py
+backend/*.sh
+backend/*.js
+backend/__pycache__/
+backend/.env
+
+# Test files
+test_*.js
+test_*.py
+test_*.sh
+check_*.js
+get_*.js
+
+# Cache and temp files
+*.log
+*.tmp
+*.temp 
